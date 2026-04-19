@@ -13,6 +13,3 @@ Features
 
 Driver Implemented
 GPIO, USART, SPI, I2C, RCC
-
-Author
-M M Shanmukh
